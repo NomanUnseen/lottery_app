@@ -1,0 +1,28 @@
+name: lottery_app
+description: "A professional Lottery Management application built with Flutter, focusing on clean architecture and efficient state management."
+version: 1.0.0+1
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.10.8 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & State Management
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.5+1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+
+  # assets:
+  #   - assets/images/
+  #   - assets/icons/
